@@ -1,4 +1,3 @@
-# customer-churn-prediction-ml-pipeline
 # Customer Churn Prediction ML Pipeline
 
 ## Problem Statement
